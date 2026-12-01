@@ -25,6 +25,7 @@ ARCHIVOS = {
     "r33": f"{AP}/Acompañamiento Embarazadas/Acompañamiento Embarazadas · Plan 20·40.html",
     "r35": f"{AP}/Altas y Bajas/Altas_Bajas_P2040.html",
     "r36": f"{AP}/Cartillas Independencia/Cartillas_Independencia_por_mes.html",
+    "r55": f"{AP}/Plan del Mes/Plan_del_Mes_2026-12.html",
     "r46": f"{AP}/Plan del Mes/Plan_del_Mes_2026-11.html",
     "r47": f"{AP}/Plan del Mes/Plan_del_Mes_2026-10.html",
     "r48": f"{AP}/Plan del Mes/Plan_del_Mes_2026-09.html",
