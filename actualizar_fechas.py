@@ -30,6 +30,7 @@ ARCHIVOS = {
     "r47": f"{AP}/Plan del Mes/Plan_del_Mes_2026-10.html",
     "r48": f"{AP}/Plan del Mes/Plan_del_Mes_2026-09.html",
     "r38": f"{AP}/Reporte Semanal/Reporte_Semanal.html",
+    "r56": f"{AP}/Reporte Semanal/Reporte_Semanal_2026-11.html",
     "r40": f"{AP}/Nutrición/Output_Nutrición/Seguimiento_Nutricional_Independencia.html",
     "r41": f"{AP}/Vacunas/Lineamientos 2026 (preliminar)/Vacunas_Lineamientos_2026.html",
     "r42": f"{RCH}/Pendientes por Niño/Pendientes_por_Nino.html",
