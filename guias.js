@@ -124,6 +124,15 @@
       ojo: "Mismas reglas que el Tablero de Metas y Pendientes por Niño. En Independencia se suma la cinta MUAC (indicador operativo), por eso su % de metas puede diferir un poco del Tablero.",
       manual: "manuales/pendientes-guias.html",
     },
+    r55: {
+      resumen: "Una práctica con voz para aprender a usar la app de las guías sin miedo: todo lo que aparece es inventado.",
+      puntos: [
+        { t: "Ábrela en el celular", d: "Se usa igual que la app. Toca «Empezar» y escucha la bienvenida; sube el volumen. El botón de la bocina apaga o prende la voz." },
+        { t: "Seis misiones", d: "Tu mes de un vistazo, a quién visito hoy, antes de tocar la puerta, el tema del mes, buscar a alguien y cómo voy con mis metas. Solo avanza cuando tocas lo que el globito señala." },
+        { t: "Al terminar", d: "Puedes repetirla o quedarte explorando la app de práctica. «Saltar práctica» la cierra en cualquier momento." },
+      ],
+      ojo: "Son datos inventados: no sirve para preparar visitas reales. Llamar, Cómo llegar y el CRM no salen de la práctica. Se puede compartir el link directo por WhatsApp; no pide contraseña.",
+    },
     r30: {
       resumen: "Arma e imprime la lista de visitas de cada guía, con la información que tú elijas.",
       puntos: [
