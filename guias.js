@@ -124,7 +124,7 @@
       ojo: "Mismas reglas que el Tablero de Metas y Pendientes por Niño. En Independencia se suma la cinta MUAC (indicador operativo), por eso su % de metas puede diferir un poco del Tablero.",
       manual: "manuales/pendientes-guias.html",
     },
-    r55: {
+    r57: {
       resumen: "Una práctica con voz para aprender a usar la app de las guías sin miedo: todo lo que aparece es inventado.",
       puntos: [
         { t: "Ábrela en el celular", d: "Se usa igual que la app. Toca «Empezar» y escucha la bienvenida; sube el volumen. El botón de la bocina apaga o prende la voz." },
@@ -179,6 +179,15 @@
     },
 
     // ── Reportes por pilar · Salud ────────────────────────────────────────
+    r58: {
+      resumen: "Las listas de trabajo de salud de Cuatro Ciénegas, que se actualizan solas: nutrición y cupón de leche, quién lleva más de un año sin medir y seguro médico.",
+      puntos: [
+        { t: "Nutrición 1 a 5 años", d: "Cada niño de 1 a 5 años 11 meses con su última medición, su estado nutricional y la columna «Visita en» el mes pasado (Sí/No), que es la que se revisa para el cupón de leche." },
+        { t: "Más de 12 meses sin medir", d: "Niños de 1 año o más sin peso ni talla en el último año, o que nunca se han medido. Se filtra de 1 a 5 años o de 6 en adelante." },
+        { t: "Seguro médico", d: "Todos los niños activos con su seguro; las barras filtran por tipo de seguro. Toca a un niño para ver su ficha: visitas e historial de mediciones." },
+      ],
+      ojo: "Medir no cuenta como visita: un niño puede estar medido en el mes y salir «No» en visita. «INSABI» ya no existe (hoy es IMSS-Bienestar), pero así sigue en el CRM.",
+    },
     r40: {
       resumen: "El seguimiento nutricional de Independencia: quién se mide, cada cuándo y cómo sale.",
       puntos: [

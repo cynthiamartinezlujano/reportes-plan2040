@@ -43,7 +43,8 @@ ARCHIVOS = {
     "r52": f"{AP}/Avance Visitas por Guía/Avance_Visitas_Guias.html",
     "r53": f"{AP}/Pendientes por Guía/Pendientes_por_Guia.html",
     "r54": f"{AP}/Perfil del Pequeño/Perfil_del_Pequeno.html",
-    "r55": f"{AP}/Perfil del Pequeño/Práctica/practica.html",
+    "r57": f"{AP}/Perfil del Pequeño/Práctica/practica.html",
+    "r58": f"{AP}/Salud CC/Salud_CC.html",
 }
 
 
