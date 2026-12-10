@@ -45,6 +45,7 @@ ARCHIVOS = {
     "r54": f"{AP}/Perfil del Pequeño/Perfil_del_Pequeno.html",
     "r57": f"{AP}/Perfil del Pequeño/Práctica/practica.html",
     "r58": f"{AP}/Salud CC/Salud_CC.html",
+    "r59": f"{AP}/KPIs Salud/KPIs_Salud.html",
 }
 
 
